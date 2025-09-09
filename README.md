@@ -1,0 +1,2 @@
+# قطعه کد DeepAI
+A [project](https://livecodes.io/?x=https://github.com/amirsafaee104138123456789-stack/amir/tree/gh-pages/src) created by [amirsafaee104138123456789-stack](https://github.com/amirsafaee104138123456789-stack) on [LiveCodes](https://livecodes.io).
