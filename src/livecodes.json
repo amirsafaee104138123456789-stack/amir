@@ -1,0 +1,32 @@
+{
+  "title": "قطعه کد DeepAI",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "xychart-beta\n    title \"تحلیل قدرت چانه‌زنی عرضه‌کنندگان مختلف\"\n    x-axis \"دسته عرضه‌کننده\" [\"مواد اولیه\", \"قطعات تخصصی\", \"تأمین‌کنندگان خارجی\", \"پیمانکاران نصب\"]\n    y-axis \"قدرت چانه‌زنی (از ۱۰)\" 0 --> 10\n    bar [5, 7, 9, 3]\n    line [5, 7, 9, 3]"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
